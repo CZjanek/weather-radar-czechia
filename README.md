@@ -1,4 +1,4 @@
-# Radario Czech Radar
+# Czech Weather Radar
 
 A compact, glass-style [Übersicht](https://tracesof.net/uebersicht/) widget showing the latest precipitation radar image for the Czech Republic.
 
